@@ -6454,11 +6454,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "030251": {
-        "name": "AES統一5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "030252": {
         "name": "漢唐元大66購03",
         "prefix": "TWSE",
@@ -65499,11 +65494,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "042929": {
-        "name": "T50反1元大5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "042931": {
         "name": "台光電國票66購06",
         "prefix": "TWSE",
@@ -78089,8 +78079,1143 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
+    "045607": {
+        "name": "台灣50中信6A購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045608": {
+        "name": "T50正2中信6A購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045609": {
+        "name": "南亞中信69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045610": {
+        "name": "台達電中信69購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045611": {
+        "name": "國巨中信6A購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045612": {
+        "name": "台積電中信69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045613": {
+        "name": "華邦電中信66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045614": {
+        "name": "華邦電中信66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045615": {
+        "name": "華邦電中信66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045616": {
+        "name": "台光電中信66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045617": {
+        "name": "禾伸堂中信66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045618": {
+        "name": "欣興中信69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045619": {
+        "name": "事欣科中信66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045620": {
+        "name": "元金2X永豐69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045622": {
+        "name": "台股增永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045623": {
+        "name": "南亞永豐67購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045624": {
+        "name": "光寶科永豐69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045625": {
+        "name": "台達電永豐67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045626": {
+        "name": "國巨永豐69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045627": {
+        "name": "廣宇永豐66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045628": {
+        "name": "台積電永豐67購07",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045629": {
+        "name": "順德永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045630": {
+        "name": "燿華永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045632": {
+        "name": "聯發科永豐69購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045634": {
+        "name": "盟立永豐67購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045635": {
+        "name": "萬海永豐68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045636": {
+        "name": "禾伸堂永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045637": {
+        "name": "禾伸堂永豐66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045638": {
+        "name": "禾伸堂永豐67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045639": {
+        "name": "禾伸堂永豐68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045641": {
+        "name": "禾伸堂永豐69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045645": {
+        "name": "聯詠永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045646": {
+        "name": "昇貿永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045647": {
+        "name": "新日興永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045648": {
+        "name": "事欣科永豐68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045649": {
+        "name": "臻鼎永豐66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045650": {
+        "name": "力成永豐66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
     "045651": {
         "name": "元債2X富邦62購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045652": {
+        "name": "同欣電永豐66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045653": {
+        "name": "光聖永豐68購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045655": {
+        "name": "緯穎永豐67購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045656": {
+        "name": "力積電永豐66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045657": {
+        "name": "富世達永豐67購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045658": {
+        "name": "旺宏國泰6A購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045659": {
+        "name": "希華國泰67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045660": {
+        "name": "禾伸堂國泰67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045661": {
+        "name": "嘉澤國泰6A購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045662": {
+        "name": "元黃金國票66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045663": {
+        "name": "元金反國票66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045664": {
+        "name": "聚陽國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045665": {
+        "name": "光寶科國票68購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045666": {
+        "name": "華碩國票66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045667": {
+        "name": "燿華國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045668": {
+        "name": "燿華國票68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045669": {
+        "name": "燿華國票69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045670": {
+        "name": "大同國票66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045671": {
+        "name": "台光電國票69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045672": {
+        "name": "南亞科國票68購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045673": {
+        "name": "大毅國票66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045674": {
+        "name": "希華國票66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045675": {
+        "name": "一詮國票66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045676": {
+        "name": "長榮國票68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045677": {
+        "name": "禾伸堂國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045678": {
+        "name": "禾伸堂國票67購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045679": {
+        "name": "禾伸堂國票68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045680": {
+        "name": "欣興國票68購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045681": {
+        "name": "新日興國票66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045682": {
+        "name": "新日興國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045683": {
+        "name": "日月光國票67購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045684": {
+        "name": "大銀國票68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045685": {
+        "name": "正文國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045686": {
+        "name": "事欣科國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045687": {
+        "name": "事欣科國票68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045688": {
+        "name": "合庫金國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045689": {
+        "name": "康舒國票67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045690": {
+        "name": "緯穎國票68購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045691": {
+        "name": "富世達國票68購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045692": {
+        "name": "台虹國票67購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045693": {
+        "name": "臺指2X富邦69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045694": {
+        "name": "台股增富邦69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045695": {
+        "name": "光寶科富邦6C購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045696": {
+        "name": "鴻海富邦68購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045697": {
+        "name": "國巨富邦6C購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045698": {
+        "name": "華碩富邦66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045699": {
+        "name": "友達富邦6C購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045700": {
+        "name": "聯發科富邦6A購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045701": {
+        "name": "希華富邦67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045702": {
+        "name": "長榮富邦68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045703": {
+        "name": "奇鋐富邦69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045704": {
+        "name": "奇鋐富邦69購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045705": {
+        "name": "臻鼎富邦68購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045706": {
+        "name": "臻鼎富邦69購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045707": {
+        "name": "臻鼎富邦69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045708": {
+        "name": "台灣50群益68購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045709": {
+        "name": "台股增群益67購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045710": {
+        "name": "台塑群益66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045711": {
+        "name": "台化群益66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045712": {
+        "name": "新纖群益66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045713": {
+        "name": "儒鴻群益6B購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045714": {
+        "name": "中興電群益66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045715": {
+        "name": "光寶科群益66購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045716": {
+        "name": "台達電群益66購09",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045717": {
+        "name": "楠梓電群益66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045718": {
+        "name": "鴻海群益69購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045719": {
+        "name": "國巨群益66購13",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045720": {
+        "name": "華邦電群益6A購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045721": {
+        "name": "台光電群益66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045722": {
+        "name": "南亞科群益6A購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045723": {
+        "name": "建準群益6B購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045724": {
+        "name": "京元電群益66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045725": {
+        "name": "盟立群益66購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045726": {
+        "name": "華新科群益6C購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045727": {
+        "name": "宏達電群益67購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045728": {
+        "name": "長榮群益66購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045729": {
+        "name": "華航群益66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045730": {
+        "name": "中信金群益68購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045731": {
+        "name": "奇鋐群益69購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045732": {
+        "name": "智原群益66購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045733": {
+        "name": "嘉澤群益68購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045734": {
+        "name": "牧德群益68購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045735": {
+        "name": "世芯群益6A購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045736": {
+        "name": "日月光群益66購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045737": {
+        "name": "臻鼎群益66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045738": {
+        "name": "天鈺群益69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045739": {
+        "name": "祥碩群益69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045740": {
+        "name": "彩晶群益67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045741": {
+        "name": "亞翔群益67購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045742": {
+        "name": "緯穎群益66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045743": {
+        "name": "力智群益6B購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045744": {
+        "name": "富世達群益67購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045745": {
+        "name": "台灣50凱基67購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045747": {
+        "name": "南亞凱基6A購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045748": {
+        "name": "台達電凱基66購13",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045749": {
+        "name": "楠梓電凱基66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045750": {
+        "name": "國巨凱基66購13",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045752": {
+        "name": "華邦電凱基66購10",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045753": {
+        "name": "台光電凱基66購12",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045754": {
+        "name": "南亞科凱基6A購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045755": {
+        "name": "京元電凱基66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045756": {
+        "name": "聯發科凱基6C購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045757": {
+        "name": "華新科凱基66購07",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045758": {
+        "name": "晶豪科凱基66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045759": {
+        "name": "大立光凱基66購12",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045760": {
+        "name": "奇鋐凱基66購09",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045761": {
+        "name": "禾伸堂凱基66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045762": {
+        "name": "禾伸堂凱基66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045763": {
+        "name": "禾伸堂凱基66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045764": {
+        "name": "禾伸堂凱基66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045765": {
+        "name": "禾伸堂凱基66購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045766": {
+        "name": "欣興凱基66購13",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045767": {
+        "name": "世芯凱基66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045768": {
+        "name": "日月光凱基6A購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045769": {
+        "name": "事欣科凱基66購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045770": {
+        "name": "臻鼎凱基66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045771": {
+        "name": "緯穎凱基66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045772": {
+        "name": "汎銓凱基66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045773": {
+        "name": "台虹凱基66購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045774": {
+        "name": "臺股指凱基66購15",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045775": {
+        "name": "臺股指凱基6A購16",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045776": {
+        "name": "鴻海台新66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045777": {
+        "name": "鴻海台新66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045778": {
+        "name": "國巨台新66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045779": {
+        "name": "國巨台新66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045780": {
+        "name": "南亞科台新6C購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045781": {
+        "name": "希華台新67購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045782": {
+        "name": "長榮台新69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045783": {
+        "name": "晶豪科台新66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045784": {
+        "name": "晶豪科台新66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045785": {
+        "name": "晶豪科台新6C購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045786": {
+        "name": "奇鋐台新6C購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045787": {
+        "name": "奇鋐台新6C購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045788": {
+        "name": "奇鋐台新6C購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045789": {
+        "name": "禾伸堂台新69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045790": {
+        "name": "禾伸堂台新69購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045791": {
+        "name": "欣興台新66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045792": {
+        "name": "欣興台新69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045793": {
+        "name": "世芯台新67購05",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045794": {
+        "name": "臻鼎台新66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045795": {
+        "name": "臻鼎台新66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045796": {
+        "name": "矽力台新66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045797": {
+        "name": "光聖台新69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045798": {
+        "name": "光聖台新69購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045799": {
+        "name": "光聖台新69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045800": {
+        "name": "愛普台新69購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045801": {
+        "name": "緯穎台新66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045802": {
+        "name": "富世達台新66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045803": {
+        "name": "南亞元大66購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045804": {
+        "name": "南亞元大66購07",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045805": {
+        "name": "台達電元大6C購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045806": {
+        "name": "鴻海元大66購09",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045807": {
+        "name": "台積電元大66購27",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045808": {
+        "name": "台積電元大66購28",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045809": {
+        "name": "燿華元大66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045810": {
+        "name": "燿華元大66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045811": {
+        "name": "燿華元大66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045812": {
+        "name": "台光電元大66購07",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045813": {
+        "name": "台光電元大66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045814": {
+        "name": "台光電元大66購09",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045815": {
+        "name": "台光電元大69購04",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045816": {
+        "name": "台光電元大6A購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045817": {
+        "name": "南亞科元大66購16",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045818": {
+        "name": "南亞科元大66購17",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045819": {
+        "name": "聯發科元大66購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045820": {
+        "name": "聯發科元大67購10",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045821": {
+        "name": "希華元大66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045822": {
+        "name": "華新科元大69購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045823": {
+        "name": "華新科元大6A購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045824": {
+        "name": "大立光元大66購25",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045825": {
+        "name": "大立光元大66購26",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045826": {
+        "name": "奇鋐元大66購07",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045827": {
+        "name": "奇鋐元大6C購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045828": {
+        "name": "亞光元大66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045831": {
+        "name": "禾伸堂元大66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045832": {
+        "name": "禾伸堂元大66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045833": {
+        "name": "禾伸堂元大66購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045834": {
+        "name": "健鼎元大66購11",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045835": {
+        "name": "玉晶光元大66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045836": {
+        "name": "宏致元大66購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045837": {
+        "name": "日月光元大66購10",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045838": {
+        "name": "事欣科元大67購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045839": {
+        "name": "事欣科元大6A購02",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045840": {
+        "name": "愛普元大66購08",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045841": {
+        "name": "洋基元大66購01",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045842": {
+        "name": "力積電元大66購09",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045843": {
+        "name": "力積電元大66購10",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045844": {
+        "name": "鴻勁元大66購06",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045845": {
+        "name": "台虹元大68購03",
+        "prefix": "TWSE",
+        "market": "TWSE"
+    },
+    "045846": {
+        "name": "勤誠元大66購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -78129,43 +79254,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "046961": {
-        "name": "南亞中信5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "046964": {
         "name": "聯發科中信66購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "046967": {
-        "name": "世芯中信5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "046971": {
-        "name": "緯穎中信5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "047036": {
         "name": "聯發科元富67購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "047050": {
-        "name": "鴻海元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "047069": {
-        "name": "欣興元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "047073": {
-        "name": "貿聯元大5C購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -83609,23 +84704,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "055328": {
-        "name": "道瓊銀凱基5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "055329": {
         "name": "道瓊銀凱基61購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055341": {
-        "name": "強茂凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055344": {
-        "name": "景碩凱基5C購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -83646,16 +84726,6 @@
     },
     "055366": {
         "name": "元金2X永豐62購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055372": {
-        "name": "世芯永豐5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055378": {
-        "name": "元黃金富邦5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -83681,11 +84751,6 @@
     },
     "055384": {
         "name": "台塑富邦61購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055388": {
-        "name": "長興富邦5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -83721,31 +84786,6 @@
     },
     "055453": {
         "name": "元金2X元大61購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055456": {
-        "name": "道瓊銀元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055468": {
-        "name": "華新元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055470": {
-        "name": "聯電元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055473": {
-        "name": "鴻海元大5C購07",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "055474": {
-        "name": "台積電元大5C購03",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -86809,16 +87849,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "057884": {
-        "name": "奇鋐永豐5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "057888": {
-        "name": "眾達永豐5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "057897": {
         "name": "華城國票61購01",
         "prefix": "TWSE",
@@ -86879,11 +87909,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "057974": {
-        "name": "臺股指凱基5C購10",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "057982": {
         "name": "光寶科元大61購04",
         "prefix": "TWSE",
@@ -86901,11 +87926,6 @@
     },
     "057992": {
         "name": "聯發科元大61購16",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "057996": {
-        "name": "奇鋐元大5C購03",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -86929,11 +87949,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "058011": {
-        "name": "眾達元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "058017": {
         "name": "啟碁元大61購05",
         "prefix": "TWSE",
@@ -86941,11 +87956,6 @@
     },
     "058032": {
         "name": "華城群益63購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "058038": {
-        "name": "鴻海群益5C購06",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -98074,11 +99084,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065466": {
-        "name": "台積電永豐5C購21",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065467": {
         "name": "聯發科永豐61購02",
         "prefix": "TWSE",
@@ -98099,48 +99104,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065472": {
-        "name": "勝一凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065473": {
-        "name": "鴻海凱基5C購08",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065477": {
-        "name": "華邦電凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065482": {
-        "name": "聯發科凱基5C購09",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065483": {
-        "name": "聯發科凱基5C購10",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065485": {
         "name": "玉晶光凱基61購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065486": {
-        "name": "群創凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065487": {
         "name": "嘉澤凱基61購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065488": {
-        "name": "世芯凱基5C購06",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -98194,38 +99164,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065537": {
-        "name": "台玻國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065538": {
-        "name": "光寶科國票5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065540": {
-        "name": "聯電國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065541": {
-        "name": "金寶國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065545": {
-        "name": "華泰國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065546": {
         "name": "智邦國票61購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065548": {
-        "name": "漢唐國票5C購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -98234,73 +99174,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065550": {
-        "name": "聯發科國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065551": {
-        "name": "聯發科國票5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065552": {
-        "name": "聯發科國票5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065555": {
-        "name": "可成國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065556": {
         "name": "華新科國票61購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065558": {
-        "name": "大立光國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065562": {
-        "name": "聯詠國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065563": {
-        "name": "健鼎國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065564": {
-        "name": "緯創國票5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065567": {
-        "name": "瑞儀國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065569": {
-        "name": "三集瑞國票5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065573": {
-        "name": "T50正2台新5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065574": {
         "name": "T50正2台新62購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065576": {
-        "name": "長興台新5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -98344,18 +99224,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065610": {
-        "name": "華邦電富邦5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065611": {
         "name": "所羅門富邦62購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065612": {
-        "name": "TPK富邦5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -98374,11 +99244,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065625": {
-        "name": "京元電群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065626": {
         "name": "聯發科群益62購01",
         "prefix": "TWSE",
@@ -98394,38 +99259,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "065634": {
-        "name": "金寶國泰5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065635": {
-        "name": "英業達國泰5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "065636": {
         "name": "南亞科國泰63購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065637": {
-        "name": "群創國泰5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065638": {
-        "name": "群創國泰5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065639": {
-        "name": "TPK國泰5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "065640": {
-        "name": "勤誠國泰5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108339,11 +109174,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "069961": {
-        "name": "華新富邦5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "069962": {
         "name": "台玻富邦62購01",
         "prefix": "TWSE",
@@ -108351,16 +109181,6 @@
     },
     "069963": {
         "name": "仁寶富邦66購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "069964": {
-        "name": "華邦電富邦5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "069965": {
-        "name": "可成富邦5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108374,18 +109194,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "069969": {
-        "name": "緯創富邦5C購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "069970": {
         "name": "緯創富邦64購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "069971": {
-        "name": "和碩富邦5C購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108429,11 +109239,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "069981": {
-        "name": "技嘉永豐5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "069982": {
         "name": "南亞科永豐76購01",
         "prefix": "TWSE",
@@ -108459,11 +109264,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "069988": {
-        "name": "緯創永豐5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "069989": {
         "name": "新日興永豐61購01",
         "prefix": "TWSE",
@@ -108484,68 +109284,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "069993": {
-        "name": "台塑台新5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "069994": {
         "name": "台積電永豐62購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "069995": {
-        "name": "大亞台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "069996": {
-        "name": "上銀台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "069997": {
         "name": "聯電台新63購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "069998": {
-        "name": "鴻海台新5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "069999": {
-        "name": "鴻海台新5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070000": {
-        "name": "仁寶台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070001": {
-        "name": "廣宇台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070002": {
-        "name": "華邦電台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070003": {
-        "name": "華邦電台新5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070004": {
-        "name": "華碩台新5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070005": {
-        "name": "微星台新5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108559,38 +109304,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070008": {
-        "name": "可成台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070009": {
-        "name": "新日興台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070010": {
-        "name": "新日興台新5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070011": {
-        "name": "新日興台新5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070012": {
-        "name": "神達台新5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070013": {
         "name": "美債2X元富62購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070014": {
-        "name": "三集瑞台新5C購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108604,73 +109319,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070017": {
-        "name": "新纖凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070018": {
-        "name": "聚陽凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070019": {
         "name": "東元凱基61購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070020": {
-        "name": "信錦凱基5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070021": {
-        "name": "華新凱基5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070022": {
-        "name": "聯電凱基5C購06",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070023": {
-        "name": "鴻海凱基5C購12",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070025": {
-        "name": "仁寶凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070026": {
-        "name": "廣宇凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070027": {
         "name": "華邦電凱基64購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070028": {
-        "name": "宏碁凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070029": {
-        "name": "華碩凱基5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070030": {
-        "name": "佳能凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070031": {
-        "name": "微星凱基5C購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108684,23 +109339,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070035": {
-        "name": "可成凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070036": {
-        "name": "長榮航凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070037": {
         "name": "奇鋐凱基61購07",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070038": {
-        "name": "緯創凱基5C購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108709,28 +109349,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070040": {
-        "name": "新日興凱基5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070041": {
-        "name": "玉晶光凱基5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070042": {
-        "name": "正文凱基5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070043": {
         "name": "和碩凱基63購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070044": {
-        "name": "台郡凱基5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108739,58 +109359,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070046": {
-        "name": "中砂元大5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070047": {
         "name": "中砂元大64購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070048": {
-        "name": "光寶科元大5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070049": {
-        "name": "光寶科元大5C購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070050": {
         "name": "光寶科元大61購09",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070051": {
-        "name": "聯電元大5C購11",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070052": {
-        "name": "聯電元大5C購12",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070053": {
-        "name": "聯電元大5C購13",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070054": {
-        "name": "鴻海元大5C購17",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070055": {
-        "name": "鴻海元大5C購18",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070056": {
-        "name": "鴻海元大5C購19",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108804,33 +109379,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070059": {
-        "name": "仁寶元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070060": {
-        "name": "仁寶元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070061": {
-        "name": "仁寶元大5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070062": {
         "name": "台積電元大61購41",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070063": {
-        "name": "華邦電元大5C購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070064": {
-        "name": "華邦電元大5C購06",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108844,43 +109394,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070067": {
-        "name": "智邦元大5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070068": {
-        "name": "智邦元大5C購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070069": {
         "name": "智邦元大64購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070070": {
-        "name": "宏碁元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070071": {
-        "name": "宏碁元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070072": {
-        "name": "敬鵬元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070073": {
-        "name": "英業達元大5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070074": {
-        "name": "英業達元大5C購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108889,18 +109404,8 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070076": {
-        "name": "矽統元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070077": {
         "name": "矽統元大64購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070078": {
-        "name": "威盛元大5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108914,11 +109419,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070081": {
-        "name": "友達元大5C購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070082": {
         "name": "友達元大61購12",
         "prefix": "TWSE",
@@ -108926,11 +109426,6 @@
     },
     "070083": {
         "name": "友達元大64購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070084": {
-        "name": "京元電元大5C購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108944,33 +109439,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070087": {
-        "name": "可成元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070088": {
-        "name": "國泰金元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070089": {
         "name": "晶豪科元大61購02",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070090": {
-        "name": "奇鋐元大5C購11",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070091": {
         "name": "奇鋐元大61購20",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070092": {
-        "name": "嘉澤元大5C購03",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -108984,33 +109459,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070095": {
-        "name": "正文元大5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070096": {
-        "name": "眾達元大5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070097": {
         "name": "眾達元大66購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070098": {
-        "name": "佳必琪元大5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070099": {
         "name": "康舒元大61購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070100": {
-        "name": "緯穎元大5C購09",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -109024,38 +109479,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070103": {
-        "name": "惠特元大5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070104": {
         "name": "AES元大61購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070105": {
-        "name": "采鈺元大5C購07",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070106": {
-        "name": "三集瑞元大5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070107": {
-        "name": "華東元大5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070108": {
         "name": "華東元大66購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070109": {
-        "name": "T50反1群益5C購03",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -109069,11 +109499,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070112": {
-        "name": "南亞群益5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070113": {
         "name": "南亞群益62購01",
         "prefix": "TWSE",
@@ -109084,103 +109509,13 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070115": {
-        "name": "允強群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070116": {
-        "name": "鴻海群益5C購13",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070117": {
-        "name": "鴻海群益5C購14",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070118": {
-        "name": "鴻海群益5C購15",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070119": {
-        "name": "鴻海群益5C購16",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070120": {
         "name": "鴻海群益61購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "070121": {
-        "name": "仁寶群益5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070122": {
-        "name": "廣宇群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070123": {
-        "name": "華邦電群益5C購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070124": {
-        "name": "佳世達群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070125": {
-        "name": "宏碁群益5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070126": {
-        "name": "英業達群益5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "070127": {
         "name": "英業達群益62購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070128": {
-        "name": "燿華群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070129": {
-        "name": "微星群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070130": {
-        "name": "群光群益5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070131": {
-        "name": "南亞科群益5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070132": {
-        "name": "友達群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070133": {
-        "name": "可成群益5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070134": {
-        "name": "可成群益5C購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -109191,41 +109526,6 @@
     },
     "070136": {
         "name": "奇鋐群益63購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070137": {
-        "name": "緯創群益5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070138": {
-        "name": "緯創群益5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070139": {
-        "name": "正文群益5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070140": {
-        "name": "乙盛群益5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070141": {
-        "name": "康舒群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070142": {
-        "name": "群電群益5C購01",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "070143": {
-        "name": "采鈺群益5C購03",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -121981,16 +122281,6 @@
     },
     "072841": {
         "name": "聯電國泰61購05",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "072843": {
-        "name": "台積電凱基5C購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "072844": {
-        "name": "台積電凱基5C購04",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -167784,16 +168074,6 @@
         "prefix": "TWSE",
         "market": "TWSE"
     },
-    "082619": {
-        "name": "鴻海統一5C購02",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "082620": {
-        "name": "台積電統一5C購04",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
     "082621": {
         "name": "鴻海元大62購18",
         "prefix": "TWSE",
@@ -167886,11 +168166,6 @@
     },
     "082640": {
         "name": "陽明元大65購03",
-        "prefix": "TWSE",
-        "market": "TWSE"
-    },
-    "082641": {
-        "name": "臺指反中信5C購01",
         "prefix": "TWSE",
         "market": "TWSE"
     },
@@ -205189,21 +205464,6 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "702252": {
-        "name": "弘塑中信5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "702281": {
-        "name": "精測元大5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "702284": {
-        "name": "穩懋元大5C購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "702311": {
         "name": "雙鴻中信5C購01",
         "prefix": "TPEX",
@@ -206744,11 +207004,6 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "704831": {
-        "name": "信驊國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "704881": {
         "name": "譜瑞兆豐62購01",
         "prefix": "TPEX",
@@ -207609,21 +207864,6 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "705570": {
-        "name": "世界凱基5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "705589": {
-        "name": "鏵友益永豐5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "705590": {
-        "name": "鑫聯永豐5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "705599": {
         "name": "雙鴻元大61購07",
         "prefix": "TPEX",
@@ -207636,16 +207876,6 @@
     },
     "705606": {
         "name": "旺矽國票61購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "705610": {
-        "name": "精材國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "705611": {
-        "name": "雙鴻國票5C購01",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -211404,58 +211634,8 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "708097": {
-        "name": "久元國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708098": {
-        "name": "台星科國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708099": {
-        "name": "正淩國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708100": {
-        "name": "亞信國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708101": {
-        "name": "佳邦國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708102": {
-        "name": "金山電國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708104": {
-        "name": "原相國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708106": {
-        "name": "新潤國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "708107": {
         "name": "群聯國票61購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708108": {
-        "name": "精華國票5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708109": {
-        "name": "磐儀國票5C購01",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -211479,11 +211659,6 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "708124": {
-        "name": "高鋒永豐5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "708125": {
         "name": "群聯永豐65購01",
         "prefix": "TPEX",
@@ -211504,11 +211679,6 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "708129": {
-        "name": "欣銓國泰5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "708130": {
         "name": "群聯國泰61購01",
         "prefix": "TPEX",
@@ -211516,11 +211686,6 @@
     },
     "708131": {
         "name": "中美晶富邦61購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "708132": {
-        "name": "環球晶富邦5C購02",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -214539,16 +214704,6 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709519": {
-        "name": "世界凱基5C購04",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709520": {
-        "name": "世紀*凱基5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709521": {
         "name": "台半凱基61購02",
         "prefix": "TPEX",
@@ -214564,53 +214719,13 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709524": {
-        "name": "系統電凱基5C購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709525": {
         "name": "宜特凱基61購02",
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709526": {
-        "name": "長科*凱基5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709527": {
-        "name": "宸曜凱基5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709528": {
         "name": "順達凱基64購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709529": {
-        "name": "群聯凱基5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709530": {
-        "name": "大綜台新5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709531": {
-        "name": "系統電台新5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709532": {
-        "name": "萊德光台新5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709533": {
-        "name": "廣運台新5C購01",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -214624,28 +214739,8 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709536": {
-        "name": "良維永豐5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709537": {
         "name": "雙鴻永豐64購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709538": {
-        "name": "久元元大5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709539": {
-        "name": "中美晶元大5C購04",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709540": {
-        "name": "世界元大5C購03",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -214654,38 +214749,8 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709542": {
-        "name": "台半元大5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709543": {
-        "name": "台半元大5C購04",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709544": {
         "name": "台半元大66購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709545": {
-        "name": "良維元大5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709546": {
-        "name": "欣銓元大5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709547": {
-        "name": "長科*元大5C購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709548": {
-        "name": "長科*元大5C購03",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -214699,33 +214764,8 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709551": {
-        "name": "順達元大5C購04",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709552": {
         "name": "順達元大64購06",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709554": {
-        "name": "聖暉*元大5C購04",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709555": {
-        "name": "方土昶群益5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709556": {
-        "name": "世界群益5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709557": {
-        "name": "台半群益5C購02",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -214734,43 +214774,8 @@
         "prefix": "TPEX",
         "market": "TPEX"
     },
-    "709559": {
-        "name": "系微群益5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
     "709560": {
         "name": "長科*群益61購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709561": {
-        "name": "南俊群益5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709562": {
-        "name": "富喬群益5C購02",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709563": {
-        "name": "群聯群益5C購03",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709564": {
-        "name": "臺慶科群益5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709565": {
-        "name": "廣運群益5C購01",
-        "prefix": "TPEX",
-        "market": "TPEX"
-    },
-    "709566": {
-        "name": "雙鴻群益5C購02",
         "prefix": "TPEX",
         "market": "TPEX"
     },
@@ -266531,6 +266536,511 @@
     },
     "720189": {
         "name": "譜瑞永豐66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720190": {
+        "name": "金居中信66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720191": {
+        "name": "華星光中信68購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720192": {
+        "name": "金居永豐67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720193": {
+        "name": "華星光永豐66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720194": {
+        "name": "華星光永豐66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720195": {
+        "name": "華星光永豐67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720196": {
+        "name": "華星光永豐68購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720197": {
+        "name": "華星光永豐68購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720198": {
+        "name": "華星光永豐69購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720199": {
+        "name": "華星光永豐6C購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720200": {
+        "name": "萬泰科永豐66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720201": {
+        "name": "群聯永豐66購05",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720202": {
+        "name": "群聯永豐66購06",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720203": {
+        "name": "群聯永豐69購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720204": {
+        "name": "聖暉*永豐66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720205": {
+        "name": "雙鴻永豐66購08",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720206": {
+        "name": "穩懋永豐66購07",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720207": {
+        "name": "穩懋永豐6C購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720208": {
+        "name": "世界群益66購04",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720209": {
+        "name": "安碁群益6B購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720210": {
+        "name": "欣銓群益66購07",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720211": {
+        "name": "金居群益66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720212": {
+        "name": "金居群益67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720213": {
+        "name": "金居群益67購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720214": {
+        "name": "長科*群益67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720215": {
+        "name": "華星光群益66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720216": {
+        "name": "華星光群益67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720217": {
+        "name": "華星光群益67購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720218": {
+        "name": "雙鴻群益6C購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720219": {
+        "name": "大綜台新66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720220": {
+        "name": "台星科台新66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720221": {
+        "name": "台燿台新66購05",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720222": {
+        "name": "台燿台新66購06",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720223": {
+        "name": "博智台新66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720224": {
+        "name": "博智台新66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720225": {
+        "name": "博智台新66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720226": {
+        "name": "華星光台新66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720227": {
+        "name": "華星光台新66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720228": {
+        "name": "華星光台新66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720229": {
+        "name": "華星光台新6C購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720230": {
+        "name": "萬泰科台新66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720231": {
+        "name": "萬潤台新66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720232": {
+        "name": "群聯台新6C購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720233": {
+        "name": "群聯台新6C購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720234": {
+        "name": "群聯台新6C購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720235": {
+        "name": "雙鴻台新66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720236": {
+        "name": "雙鴻台新66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720237": {
+        "name": "穩懋台新66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720238": {
+        "name": "穩懋台新66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720239": {
+        "name": "穩懋台新6C購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720240": {
+        "name": "穩懋台新6C購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720241": {
+        "name": "台星科凱基66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720242": {
+        "name": "台燿凱基66購06",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720243": {
+        "name": "信昌電凱基66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720244": {
+        "name": "華星光凱基66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720245": {
+        "name": "華星光凱基66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720246": {
+        "name": "華星光凱基66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720247": {
+        "name": "華星光凱基66購04",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720248": {
+        "name": "華星光凱基66購05",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720249": {
+        "name": "華星光凱基66購06",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720250": {
+        "name": "華星光凱基66購07",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720251": {
+        "name": "萬泰科凱基66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720252": {
+        "name": "群聯凱基66購13",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720253": {
+        "name": "雙鴻凱基66購06",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720254": {
+        "name": "穩懋凱基66購13",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720255": {
+        "name": "金居國泰67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720256": {
+        "name": "信昌電國泰6A購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720257": {
+        "name": "華星光國泰67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720258": {
+        "name": "新復興國泰67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720259": {
+        "name": "台星科元大66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720260": {
+        "name": "台燿元大66購12",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720261": {
+        "name": "台燿元大66購13",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720262": {
+        "name": "印能元大66購04",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720263": {
+        "name": "安碁元大66購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720264": {
+        "name": "協易機元大66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720265": {
+        "name": "博智元大6B購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720266": {
+        "name": "富喬元大66購06",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720267": {
+        "name": "富喬元大69購05",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720268": {
+        "name": "華星光元大66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720269": {
+        "name": "華星光元大66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720270": {
+        "name": "萬泰科元大66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720271": {
+        "name": "萬潤元大66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720272": {
+        "name": "台燿富邦66購04",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720273": {
+        "name": "台燿富邦68購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720274": {
+        "name": "威剛富邦69購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720275": {
+        "name": "頎邦富邦68購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720276": {
+        "name": "環球晶富邦66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720277": {
+        "name": "環球晶富邦67購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720278": {
+        "name": "台星科國票67購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720279": {
+        "name": "台燿國票67購05",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720280": {
+        "name": "兆利國票6A購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720281": {
+        "name": "安碁國票67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720282": {
+        "name": "協易機國票68購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720283": {
+        "name": "家登國票66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720284": {
+        "name": "華星光國票67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720285": {
+        "name": "新復興國票66購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720286": {
+        "name": "萬泰科國票67購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720287": {
+        "name": "群聯國票68購03",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720288": {
+        "name": "豪勉國票66購02",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720289": {
+        "name": "雙鴻國票68購01",
+        "prefix": "TPEX",
+        "market": "TPEX"
+    },
+    "720290": {
+        "name": "穩懋國票68購01",
         "prefix": "TPEX",
         "market": "TPEX"
     },
